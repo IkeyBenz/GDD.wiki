@@ -9,16 +9,16 @@ Your score increments based on how much time you are around before you die. 		As
 ###(FUTURE) POSSIBILITIES###
 High-jackers with armor on them: the later waves could require you to hit them in a certain place on their body in order to kill them. Coins could fall out of high-jackers after you kill them. Collect these coins to upgrade your weapon. A reload function where the player has a limited amount of bullets, so they can’t just spray fire.
 
-##LEVEL DESIGN## 
+##LEVEL DESIGN
 Ideally, it will be one level with multiple waves of high-jackers. The level should look something like: The edges of your screen will look like the inside of your helicopter. In the center of that, there will be two helicopters slightly moving in front of you. Those helicopters will have a side facing you that is completely opened, exposing the high-jackers and the passengers. Each level will look like this but after every wave, the number of helicopters might increase as well as the number of high-jackers in them. After you kill the high-jackers, their helicopters will fly out of your field of view and you’ll get a popup saying “Wave \(waveNumber) Completed!” Then five seconds later more helicopters will fly into your view at higher difficulty. 
 
 ##TECHNICAL##
 ###Controls:###
-	Tap on high-jacker to shoot at him.
+Tap on high-jacker to shoot at him.
 ###Scenes:###
-	Two scenes: Initial startup screen, has the play button. Game scene, playing it.
+Two scenes: Initial startup screen, has the play button. Game scene, playing it.
 ###Classes/CCBs:###
-	Helicopter class and CCB
-	High-jacker and Passenger CCB (maybe also classes I’m not sure)
-	Gameplay class and CCB
-	Startup Screen CCB (maybe also class)
+Helicopter class and CCB
+High-jacker and Passenger CCB (maybe also classes I’m not sure)
+Gameplay class and CCB
+Startup Screen CCB (maybe also class)
